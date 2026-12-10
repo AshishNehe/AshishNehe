@@ -37,6 +37,8 @@ Computer Science student passionate about software development. Currently streng
 
 - **Cummins Nurturing Brilliance Scholar**
   - Selected as a Cummins Nurturing Brilliance Scholar based on academic merit. The program provides scholarship support, mentorship, and professional development opportunities.
+- **Amrut Meritorious Student**
+  - Recognized as an Amrut Meritorious Student for academic performance and merit at Amrutvahini College of Engineering.
 
 ## Current Focus
 
